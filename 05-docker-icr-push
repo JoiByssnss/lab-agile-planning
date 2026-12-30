@@ -1,0 +1,16 @@
+docker push us.icr.io/${SN_ICR_NAMESPACE}/tax-calculator
+Using default tag: latest
+The push refers to repository [us.icr.io/sn-labs-al0nlabun3ts/tax-calculator]
+fa42a2dc3a29: Preparing 
+c05e144fd264: Preparing 
+5839f43fe50b: Preparing 
+55d3586a6dc9: Preparing 
+12afb4041b7d: Preparing 
+0128d99696c8: Preparing 
+f40497ee2e95: Preparing 
+0d966d88ed9f: Preparing 
+da337a3f2825: Preparing 
+f40497ee2e95: Pushed 
+a43e775dc61f: Pushed 
+54ae9782e24f: Pushed 
+latest: digest: sha256:2461115ae486b653fd38de16c90c855c3ec9272d48b368c61036a30c313a8ecb size: 2816
