@@ -1,0 +1,3 @@
+docker run -it -d -p 8080:80 tax-calculator
+
+4efe513178cdd792c7c4bf160828e220cf54590bfeb97f479538537257b520da
