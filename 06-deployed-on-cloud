@@ -1,0 +1,65 @@
+ibmcloud ce application get --name tax-calculator
+OK
+
+Name:               tax-calculator  
+ID:                 7121e1ab-573b-4296-85ea-920fbfa87958  
+Project Name:       Code Engine - sn-labs-al0nlabun3ts  
+Project ID:         770a12ad-bbac-4091-9444-ecfe708596fc  
+Age:                2m6s  
+Created:            2026-12-30T11:02:31-05:00  
+URL:                https://tax-calculator.2izpe6uxhyi7.us-south.codeengine.appdomain.cloud  
+Cluster Local URL:  http://tax-calculator.2izpe6uxhyi7.svc.cluster.local  
+Console URL:        https://cloud.ibm.com/codeengine/project/us-south/770a12ad-bbac-4091-9444-ecfe708596fc/application/tax-calculator/configuration  
+Status Summary:     Application deployed successfully  
+
+Environment Variables:    
+  Type     Name             Value  
+  Literal  CE_API_BASE_URL  https://api.private.us-south.codeengine.cloud.ibm.com  
+  Literal  CE_APP           tax-calculator  
+  Literal  CE_DOMAIN        us-south.codeengine.appdomain.cloud  
+  Literal  CE_PROJECT_ID    770a12ad-bbac-4091-9444-ecfe708596fc  
+  Literal  CE_REGION        us-south  
+  Literal  CE_SUBDOMAIN     2izpe6uxhyi7  
+Image:                  us.icr.io/sn-labs-al0nlabun3ts/tax-calculator  
+Resource Allocation:      
+  CPU:                1  
+  Ephemeral Storage:  400M  
+  Memory:             4G  
+Registry Secrets:         
+  icr-secret  
+Port:                   80  
+
+Revisions:          
+  tax-calculator-00001:    
+    Age:                2m6s  
+    Latest:             true  
+    Traffic:            100%  
+    Image:              us.icr.io/sn-labs-al0nlabun3ts/tax-calculator (pinned to 246111)  
+    Running Instances:  0  
+
+Runtime:            
+  Concurrency:       100  
+  Maximum Scale:     10  
+  Minimum Scale:     0  
+  Scale Down Delay:  0  
+  Timeout:           300  
+  Trusted profiles:  disabled  
+
+Readiness Probe:    
+  Type:  tcp  
+  Port:  0 (use listening port)  
+
+Conditions:         
+  Type                 OK    Age   Reason  
+  ConfigurationsReady  true  106s    
+  Ready                true  94s     
+  RoutesReady          true  94s     
+
+Events:             
+  Type    Reason   Age   Source              Messages  
+  Normal  Created  2m8s  service-controller  Created Configuration "tax-calculator"  
+  Normal  Created  2m8s  service-controller  Created Route "tax-calculator"  
+
+For troubleshooting information visit: https://cloud.ibm.com/docs/codeengine?topic=codeengine-troubleshoot-apps.
+Run 'ibmcloud ce application events -n tax-calculator' to get the system events of the application instances.
+Run 'ibmcloud ce application logs -f -n tax-calculator' to follow the logs of the application instances.
